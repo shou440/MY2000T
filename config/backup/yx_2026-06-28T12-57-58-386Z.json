@@ -1,0 +1,298 @@
+[
+  {
+    "yx_index": 65538,
+    "device_no": 1,
+    "yx_no": 2,
+    "yx_name": "储能位置",
+    "value0_dec": "未储能",
+    "value1_dec": "储能",
+    "value_map": "",
+    "is_reserve": 0,
+    "is_valid": 1,
+    "soe_flag": 1
+  },
+  {
+    "yx_index": 65539,
+    "device_no": 1,
+    "yx_no": 3,
+    "yx_name": "遥信3",
+    "value0_dec": "分",
+    "value1_dec": "合",
+    "value_map": "",
+    "is_reserve": 0,
+    "is_valid": 1,
+    "soe_flag": 1
+  },
+  {
+    "yx_index": 65540,
+    "device_no": 1,
+    "yx_no": 4,
+    "yx_name": "遥信4",
+    "value0_dec": "分",
+    "value1_dec": "合",
+    "value_map": "",
+    "is_reserve": 0,
+    "is_valid": 1,
+    "soe_flag": 1
+  },
+  {
+    "yx_index": 65541,
+    "device_no": 1,
+    "yx_no": 5,
+    "yx_name": "遥信5",
+    "value0_dec": "分",
+    "value1_dec": "合",
+    "value_map": "",
+    "is_reserve": 0,
+    "is_valid": 1,
+    "soe_flag": 1
+  },
+  {
+    "yx_index": 65542,
+    "device_no": 1,
+    "yx_no": 6,
+    "yx_name": "遥信6",
+    "value0_dec": "分",
+    "value1_dec": "合",
+    "value_map": "",
+    "is_reserve": 0,
+    "is_valid": 1,
+    "soe_flag": 1
+  },
+  {
+    "yx_index": 65543,
+    "device_no": 1,
+    "yx_no": 7,
+    "yx_name": "遥信7",
+    "value0_dec": "分",
+    "value1_dec": "合",
+    "value_map": "",
+    "is_reserve": 0,
+    "is_valid": 1,
+    "soe_flag": 1
+  },
+  {
+    "yx_index": 65544,
+    "device_no": 1,
+    "yx_no": 8,
+    "yx_name": "遥信8",
+    "value0_dec": "分",
+    "value1_dec": "合",
+    "value_map": "",
+    "is_reserve": 0,
+    "is_valid": 1,
+    "soe_flag": 1
+  },
+  {
+    "yx_index": 131073,
+    "device_no": 2,
+    "yx_no": 1,
+    "yx_name": "遥信1",
+    "value0_dec": "分",
+    "value1_dec": "合",
+    "value_map": "",
+    "is_reserve": 0,
+    "is_valid": 1,
+    "soe_flag": 1
+  },
+  {
+    "yx_index": 131074,
+    "device_no": 2,
+    "yx_no": 2,
+    "yx_name": "遥信2",
+    "value0_dec": "分",
+    "value1_dec": "合",
+    "value_map": "",
+    "is_reserve": 0,
+    "is_valid": 1,
+    "soe_flag": 1
+  },
+  {
+    "yx_index": 131075,
+    "device_no": 2,
+    "yx_no": 3,
+    "yx_name": "遥信3",
+    "value0_dec": "分",
+    "value1_dec": "合",
+    "value_map": "",
+    "is_reserve": 0,
+    "is_valid": 1,
+    "soe_flag": 1
+  },
+  {
+    "yx_index": 589825,
+    "device_no": 9,
+    "yx_no": 1,
+    "yx_name": "遥信1",
+    "value0_dec": "分",
+    "value1_dec": "合",
+    "value_map": "",
+    "is_reserve": 0,
+    "is_valid": 1,
+    "soe_flag": 1
+  },
+  {
+    "yx_index": 589826,
+    "device_no": 9,
+    "yx_no": 2,
+    "yx_name": "遥信2",
+    "value0_dec": "分",
+    "value1_dec": "合",
+    "value_map": "",
+    "is_reserve": 0,
+    "is_valid": 1,
+    "soe_flag": 1
+  },
+  {
+    "yx_index": 589827,
+    "device_no": 9,
+    "yx_no": 3,
+    "yx_name": "遥信3",
+    "value0_dec": "分",
+    "value1_dec": "合",
+    "value_map": "",
+    "is_reserve": 0,
+    "is_valid": 1,
+    "soe_flag": 1
+  },
+  {
+    "yx_index": 589828,
+    "device_no": 9,
+    "yx_no": 4,
+    "yx_name": "遥信4",
+    "value0_dec": "分",
+    "value1_dec": "合",
+    "value_map": "",
+    "is_reserve": 0,
+    "is_valid": 1,
+    "soe_flag": 1
+  },
+  {
+    "yx_index": 589829,
+    "device_no": 9,
+    "yx_no": 5,
+    "yx_name": "遥信5",
+    "value0_dec": "分",
+    "value1_dec": "合",
+    "value_map": "",
+    "is_reserve": 0,
+    "is_valid": 1,
+    "soe_flag": 1
+  },
+  {
+    "yx_no": 6,
+    "yx_index": 589830,
+    "device_no": 9,
+    "yx_name": "储能状态",
+    "yx_addr": 0,
+    "yx_type": 1,
+    "value0_desc": "分",
+    "value1_desc": "合",
+    "value": 0,
+    "fresh_tick": 0
+  },
+  {
+    "yx_no": 1,
+    "yx_index": 655361,
+    "device_no": 10,
+    "yx_name": "遥信1",
+    "value": 0,
+    "fresh_tick": 0
+  },
+  {
+    "yx_no": 2,
+    "yx_index": 655362,
+    "device_no": 10,
+    "yx_name": "遥信2",
+    "value": 0,
+    "fresh_tick": 0
+  },
+  {
+    "yx_no": 3,
+    "yx_index": 655363,
+    "device_no": 10,
+    "yx_name": "遥信3",
+    "value": 0,
+    "fresh_tick": 0
+  },
+  {
+    "yx_no": 4,
+    "yx_index": 655364,
+    "device_no": 10,
+    "yx_name": "遥信4",
+    "value": 0,
+    "fresh_tick": 0
+  },
+  {
+    "yx_no": 5,
+    "yx_index": 655365,
+    "device_no": 10,
+    "yx_name": "遥信5",
+    "value": 0,
+    "fresh_tick": 0
+  },
+  {
+    "yx_no": 6,
+    "yx_index": 655366,
+    "device_no": 10,
+    "yx_name": "储能状态",
+    "yx_addr": 0,
+    "yx_type": 1,
+    "value0_desc": "分",
+    "value1_desc": "合",
+    "value": 0,
+    "fresh_tick": 0
+  },
+  {
+    "yx_no": 1,
+    "yx_index": 720897,
+    "device_no": 11,
+    "yx_name": "遥信1",
+    "value": 0,
+    "fresh_tick": 0
+  },
+  {
+    "yx_no": 2,
+    "yx_index": 720898,
+    "device_no": 11,
+    "yx_name": "遥信2",
+    "value": 0,
+    "fresh_tick": 0
+  },
+  {
+    "yx_no": 3,
+    "yx_index": 720899,
+    "device_no": 11,
+    "yx_name": "遥信3",
+    "value": 0,
+    "fresh_tick": 0
+  },
+  {
+    "yx_no": 4,
+    "yx_index": 720900,
+    "device_no": 11,
+    "yx_name": "遥信4",
+    "value": 0,
+    "fresh_tick": 0
+  },
+  {
+    "yx_no": 5,
+    "yx_index": 720901,
+    "device_no": 11,
+    "yx_name": "遥信5",
+    "value": 0,
+    "fresh_tick": 0
+  },
+  {
+    "yx_no": 6,
+    "yx_index": 720902,
+    "device_no": 11,
+    "yx_name": "储能状态",
+    "yx_addr": 0,
+    "yx_type": 1,
+    "value0_desc": "分",
+    "value1_desc": "合",
+    "value": 0,
+    "fresh_tick": 0
+  }
+]

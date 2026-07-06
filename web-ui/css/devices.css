@@ -1,0 +1,147 @@
+/* 设备管理页面样式 */
+
+.filter-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.filter-controls label {
+    font-size: 14px;
+    color: #333;
+    font-weight: 500;
+}
+
+.filter-controls select {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #333;
+    background: white;
+    cursor: pointer;
+    min-width: 200px;
+}
+
+.filter-controls select:focus {
+    outline: none;
+    border-color: #ff6f00;
+}
+
+/* 设备状态指示 */
+.device-status {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.device-status::before {
+    content: '';
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #4caf50;
+}
+
+.device-status.offline::before {
+    background: #f44336;
+}
+
+/* 设备类型标签 */
+.device-type {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 500;
+    background: #e0e0e0;
+    color: #616161;
+}
+
+/* 规约标签 */
+.protocol-tag {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 500;
+    background: #e8eaf6;
+    color: #3f51b5;
+}
+
+/* 操作按钮组 */
+.action-buttons {
+    display: flex;
+    gap: 4px;
+}
+
+/* 表格加载状态 */
+.table-loading {
+    text-align: center;
+    padding: 40px;
+    color: #999;
+}
+
+/* 无数据提示 */
+.no-data {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+}
+
+/* 设备详情对话框 */
+.detail-info {
+    padding: 10px 0;
+}
+
+.detail-info p {
+    margin: 8px 0;
+    padding: 6px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.detail-info p strong {
+    display: inline-block;
+    width: 120px;
+    color: #333;
+}
+
+/* 编辑表单 */
+.form-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.form-field {
+    flex: 1;
+}
+
+.form-field label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #333;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+    outline: none;
+    border-color: #ff6f00;
+}
+
+.form-field input[readonly] {
+    background: #f5f5f5;
+    cursor: not-allowed;
+}

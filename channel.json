@@ -1,0 +1,39 @@
+[
+{
+    "channel_type": "mqtt",
+    "channel_no": 3,
+    "channel_name": "mqtt采集通道",
+    "source_ip": "127.0.0.1",
+    "source_port": 5800,
+    "dest_ip": "127.0.0.1",
+    "dest_port": 2404,
+    "com_port": "ttyS2",
+    "port_baud": 9600,
+    "com_parity": 0,
+    "start_bits": 1,
+    "stop_bits": 1,
+    "com_param": "",
+    "time_out": 60,
+    "check_gap": 10,
+    "is_valid": 1
+  },
+  {
+    "channel_type": "TCPServer",
+    "channel_no": 4,
+    "channel_name": "IEC104转发通道",
+    "source_ip": "127.0.0.1",
+    "source_port": 2404,
+    "dest_ip": "127.0.0.1",
+    "dest_port": 2405,
+    "com_port": "ttyS1",
+    "port_baud": 9600,
+    "com_parity": 0,
+    "start_bits": 1,
+    "stop_bits": 1,
+    "com_param": "",
+    "time_out": 6000,
+    "check_gap": 10000,
+    "is_valid": 1
+  }
+  
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "yx_no": 1,
+    "yx_index": 589825,
+    "device_no": 9,
+    "yx_name": "开关位置",
+    "yx_type": 0,
+    "value0_dec": "分",
+    "value1_dec": "合",
+    "is_reserve": false,
+    "soe_flag": false,
+    "value": 0,
+    "fresh_tick": 0
+  }
+]

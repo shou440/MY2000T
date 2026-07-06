@@ -1,0 +1,38 @@
+[
+  {
+    "channel_type": "serialtrans",
+    "channel_no": 1,
+    "channel_name": "transchannel",
+    "source_ip": "127.0.0.1",
+    "source_port": 2405,
+    "dest_ip": "127.0.0.1",
+    "dest_port": 2405,
+    "com_port": "ttyS1",
+    "port_baud": 9600,
+    "com_parity": 0,
+    "start_bits": 1,
+    "stop_bits": 1,
+    "com_param": "",
+    "time_out": 6000,
+    "check_gap": 10000,
+    "is_valid": 1
+  },
+     {
+    "channel_type": "Serial",
+    "channel_no": 2,
+    "channel_name": "Inverter",
+    "source_ip": "127.0.0.1",
+    "source_port": 5800,
+    "dest_ip": "127.0.0.1",
+    "dest_port": 2404,
+    "com_port": "ttyS2",
+    "port_baud": 9600,
+    "com_parity": 0,
+    "start_bits": 1,
+    "stop_bits": 1,
+    "com_param": "",
+    "time_out": 60,
+    "check_gap": 10,
+    "is_valid": 1
+  }
+]

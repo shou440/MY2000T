@@ -1,0 +1,30 @@
+[
+  {
+    "gateway_no": 8,
+    "device_no": 1,
+    "trans_no": 1,
+    "yx_no": 2,
+    "is_reserve": 0
+  },
+  {
+    "gateway_no": 8,
+    "device_no": 1,
+    "trans_no": 2,
+    "yx_no": 3,
+    "is_reserve": 0
+  },
+  {
+    "gateway_no": 8,
+    "device_no": 1,
+    "trans_no": 4,
+    "yx_no": 4,
+    "is_reserve": 0
+  },
+  {
+    "gateway_no": 8,
+    "device_no": 3,
+    "trans_no": 3,
+    "yx_no": 7,
+    "is_reserve": 0
+  }
+]

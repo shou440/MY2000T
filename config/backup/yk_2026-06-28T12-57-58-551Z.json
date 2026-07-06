@@ -1,0 +1,56 @@
+[
+  {
+    "yk_index": 65537,
+    "yk_type": 0,
+    "device_no": 1,
+    "yk_no": 1,
+    "yk_name": "遥控分合闸",
+    "yx_no": 0,
+    "yx_value": 0,
+    "sel_timeout": 10000,
+    "commit_timeout": 30000,
+    "need_sel": 1
+  },
+  {
+    "yk_index": 65538,
+    "yk_type": 0,
+    "device_no": 1,
+    "yk_no": 2,
+    "yk_name": "遥控2",
+    "yx_no": 0,
+    "yx_value": 0,
+    "sel_timeout": 10000,
+    "commit_timeout": 30000,
+    "need_sel": 1
+  },
+  {
+    "yk_no": 1,
+    "yk_index": 196609,
+    "device_no": 3,
+    "yk_name": "遥控分合闸",
+    "yk_addr": 0,
+    "yk_type": 0,
+    "yx_no": 1,
+    "current_value": 0
+  },
+  {
+    "yk_no": 1,
+    "yk_index": 327681,
+    "device_no": 5,
+    "yk_name": "遥控分合闸",
+    "yk_addr": 0,
+    "yk_type": 0,
+    "yx_no": 1,
+    "current_value": 0
+  },
+  {
+    "yk_no": 1,
+    "yk_index": 393217,
+    "device_no": 6,
+    "yk_name": "遥控分合闸",
+    "yk_addr": 0,
+    "yk_type": 0,
+    "yx_no": 1,
+    "current_value": 0
+  }
+]

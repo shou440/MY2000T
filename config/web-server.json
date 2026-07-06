@@ -1,0 +1,32 @@
+{
+  "server": {
+    "port": 80,
+    "max_connections": 10,
+    "memory_limit_mb": 128,
+    "jwt_secret": "my2000_gateway_secret_key_2026",
+    "jwt_expires_in": "24h"
+  },
+  "data": {
+    "path": "../config",
+    "files": {
+      "channels": "channel.json",
+      "devices": "device.json",
+      "yx": "yx.json",
+      "yc": "yc.json",
+      "yk": "yk.json",
+      "transyx": "transyx.json",
+      "transyc": "transyc.json",
+      "users": "user.json"
+    }
+  },
+  "logging": {
+    "path": "../logs",
+    "level": "info",
+    "rotation": "daily"
+  },
+  "monitor": {
+    "memory_check_interval_ms": 60000,
+    "memory_limit_mb": 100,
+    "auto_restart": true
+  }
+}

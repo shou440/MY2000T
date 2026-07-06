@@ -1,0 +1,15 @@
+# frpc.toml
+serverAddr = "106.52.61.218"
+serverPort = 7000
+auth.method = "token"
+auth.token = "my3332361"
+loginFailExit = false 
+transport.heartbeatInterval = 30 
+transport.heartbeatTimeout = 90
+
+[[proxies]]
+name = "device20260501001_sftp"
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 22
+remotePort = 6001

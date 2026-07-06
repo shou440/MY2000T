@@ -1,0 +1,42 @@
+1、将JDK1.8文件和frpc内网透传文件包传输到目标机器上的/home/soft文件夹
+2、创建/usr下的local目录
+
+1、安装Java运行环境
+tar -zxvf jdk-8u491-linux-aarch64.tar.gz -C /usr/local
+
+export JAVA_HOME=/usr/local/jdk1.8.0_491
+export JRE_HOME=$JAVA_HOME/jre
+export CLASSPATH=.:$JAVA_HOME/lib:$JRE_HOME/lib
+export PATH=$JAVA_HOME/bin:$PATH
+
+2、安装frpc
+
+(1)解压文件frp_0.61.2_linux_arm.tar.gz
+   tar -zxvf frp_0.61.2_linux_arm.tar.gz -C /usr/local
+
+(2)编辑文件frpc.toml
+# frpc.toml
+serverAddr = "106.52.61.218"
+serverPort = 7000
+auth.method = "token"
+auth.token = "my3332361"
+loginFailExit = false 
+transport.heartbeatInterval = 30 
+transport.heartbeatTimeout = 90
+
+[[proxies]]
+name = "device20260501001_sftp"
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 22
+remotePort = 6001
+
+
+(3)设置自动启动/etc/htset/autorun
+
+./frps -c frps.toml
+
+
+4g_server &i
+bash /home/my2000/my2000.sh &
+/usr/local/frp_0.61.2_linux_arm/frpc -c /usr/local/frp_0.61.2_linux_arm/frpc.toml

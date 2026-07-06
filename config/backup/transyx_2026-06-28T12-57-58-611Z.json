@@ -1,0 +1,130 @@
+[
+  {
+    "gateway_no": 8,
+    "device_no": 1,
+    "trans_no": 1,
+    "yx_no": 2,
+    "is_reserve": 0
+  },
+  {
+    "gateway_no": 8,
+    "device_no": 1,
+    "trans_no": 2,
+    "yx_no": 3,
+    "is_reserve": 0
+  },
+  {
+    "gateway_no": 8,
+    "device_no": 1,
+    "trans_no": 4,
+    "yx_no": 4,
+    "is_reserve": 0
+  },
+  {
+    "gateway_no": 8,
+    "device_no": 3,
+    "trans_no": 3,
+    "yx_no": 7,
+    "is_reserve": 0
+  },
+  {
+    "gateway_no": 4,
+    "trans_no": 1,
+    "device_no": 9,
+    "yx_no": 1,
+    "is_reserve": false,
+    "yx_value": 0,
+    "need_upload": false,
+    "value_valid": false
+  },
+  {
+    "gateway_no": 4,
+    "trans_no": 2,
+    "device_no": 9,
+    "yx_no": 2,
+    "is_reserve": false,
+    "yx_value": 0,
+    "need_upload": false,
+    "value_valid": false
+  },
+  {
+    "gateway_no": 4,
+    "trans_no": 3,
+    "device_no": 10,
+    "yx_no": 1,
+    "is_reserve": false,
+    "yx_value": 0,
+    "need_upload": false,
+    "value_valid": false
+  },
+  {
+    "gateway_no": 4,
+    "trans_no": 4,
+    "device_no": 10,
+    "yx_no": 2,
+    "is_reserve": false,
+    "yx_value": 0,
+    "need_upload": false,
+    "value_valid": false
+  },
+  {
+    "gateway_no": 4,
+    "trans_no": 5,
+    "device_no": 10,
+    "yx_no": 3,
+    "is_reserve": false,
+    "yx_value": 0,
+    "need_upload": false,
+    "value_valid": false
+  },
+  {
+    "gateway_no": 4,
+    "trans_no": 6,
+    "device_no": 10,
+    "yx_no": 4,
+    "is_reserve": false,
+    "yx_value": 0,
+    "need_upload": false,
+    "value_valid": false
+  },
+  {
+    "gateway_no": 4,
+    "trans_no": 7,
+    "device_no": 10,
+    "yx_no": 5,
+    "is_reserve": false,
+    "yx_value": 0,
+    "need_upload": false,
+    "value_valid": false
+  },
+  {
+    "gateway_no": 4,
+    "trans_no": 8,
+    "device_no": 10,
+    "yx_no": 6,
+    "is_reserve": false,
+    "yx_value": 0,
+    "need_upload": false,
+    "value_valid": false
+  },
+  {
+    "gateway_no": 13,
+    "trans_no": 1,
+    "device_no": 9,
+    "yx_no": 1,
+    "is_reserve": false,
+    "yx_value": 0,
+    "need_upload": false,
+    "value_valid": false
+  },
+  {
+    "gateway_no": 13,
+    "trans_no": 2,
+    "device_no": 9,
+    "yx_no": 2,
+    "is_reserve": false,
+    "yx_value": 0,
+    "need_upload": false,
+    "value_valid": false
+  }
+]

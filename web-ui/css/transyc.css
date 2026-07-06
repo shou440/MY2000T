@@ -1,0 +1,122 @@
+/* 遥测转发页面样式 */
+.transyc-container {
+    display: flex;
+    height: calc(100vh - 120px);
+    background: #f5f5f5;
+}
+
+.transyc-sidebar {
+    width: 280px;
+    background: white;
+    border-right: 1px solid #e0e0e0;
+    display: flex;
+    flex-direction: column;
+}
+
+.transyc-sidebar .sidebar-header {
+    padding: 15px;
+    background: #f5f5f5;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.transyc-sidebar .sidebar-header h3 {
+    margin: 0;
+    font-size: 14px;
+    color: #333;
+}
+
+.transyc-sidebar .tree-container {
+    flex: 1;
+    overflow-y: auto;
+    padding: 10px;
+}
+
+.transyc-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background: white;
+    margin: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.transyc-main .main-header {
+    padding: 15px 20px;
+    background: #f5f5f5;
+    border-bottom: 1px solid #e0e0e0;
+    display: flex;
+    align-items: center;
+}
+
+.transyc-main .main-header span {
+    font-size: 14px;
+    color: #666;
+}
+
+.transyc-main .table-container {
+    flex: 1;
+    overflow-y: auto;
+    padding: 15px;
+}
+
+/* 树形结构样式 */
+.tree-channel {
+    margin-bottom: 5px;
+}
+
+.tree-channel-header {
+    padding: 6px 8px;
+    cursor: pointer;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.tree-channel-header:hover {
+    background: #e3f2fd;
+}
+
+.tree-toggle {
+    font-size: 10px;
+    color: #666;
+    transition: transform 0.2s;
+}
+
+.tree-toggle.expanded {
+    transform: rotate(90deg);
+}
+
+.tree-device-list {
+    display: none;
+    margin-left: 15px;
+}
+
+.tree-device-list.expanded {
+    display: block;
+}
+
+.tree-device-item {
+    padding: 4px 8px;
+    cursor: pointer;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.tree-device-item:hover {
+    background: #f5f5f5;
+}
+
+.tree-device-item.selected {
+    background: #1976d2;
+    color: white;
+}
+
+/* 按钮组样式 */
+.header-buttons {
+    display: flex;
+    gap: 8px;
+}
